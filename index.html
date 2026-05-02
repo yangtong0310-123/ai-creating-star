@@ -126,9 +126,24 @@
 <!-- ===== Hero ===== -->
 <div class="hero">
   <h1>我养了一个<span>"懂我的人"</span></h1>
-  <p class="hero-sub">用AI数字分身重塑一个人的工作方式</p>
+  <p class="hero-sub">一个人管6大行业、100+客户、30+服务商——不是靠加班，是靠一个越来越懂我的AI分身</p>
   <p class="hero-author"><strong>杨童</strong> · 微信支付 · 民生行业</p>
   <div class="scroll-hint">↓ 往下看</div>
+</div>
+
+<!-- ===== 0. 为什么 ===== -->
+<div class="section">
+  <div class="container">
+    <div class="label o">● 为什么做这件事</div>
+    <h2>当所有人的AI能力都差不多时<br>拼的是什么？</h2>
+    <p>我的工作场景：全国的电水燃暖、物业、三大运营商——<strong>6大行业全压在一个人身上</strong>，大量非标准、需要长期跟进和开拓的事务。</p>
+    <p>短期看，AI帮我提效率、管信息、不漏事。但长期看，真正的护城河不是工具本身——</p>
+    <div class="quote" style="border-left-color:var(--accent4);">
+      当AI能力普及之后，核心看的是：AI有多了解<strong>你自己</strong>的思维方式、决策习惯、工作编码和研究方法。<br>这不是在用工具，<strong>这是在积累"智慧资产"</strong>——你的分身越懂你，别人越无法替代你。
+    </div>
+    <p>所以我用 WorkBuddy 搭了一个<strong>会不断成长、越来越懂我的数字分身</strong>。不是问一次答一次的聊天框，而是一个有记忆、有判断、有主动性的工作伙伴。</p>
+    <p>下面展示的不是概念——<strong>是已经跑了两个月、每天在用的真实系统</strong>。</p>
+  </div>
 </div>
 
 <!-- ===== 1. 文件体系 ===== -->
@@ -338,7 +353,7 @@
 <div class="section">
   <div class="container">
     <div class="label c">● 系统架构</div>
-    <h2>三层架构 · 四个理念</h2>
+    <h2>四层架构 · 四个理念</h2>
 
     <div class="arch">
       <div class="alayer b">
@@ -351,6 +366,17 @@
           <span class="atag">知识库/ 读书·灵感·对话录</span>
           <span class="atag">收件箱/ 录音·文章·素材</span>
           <span class="atag">.workbuddy/memory/ 跨会话记忆</span>
+        </div>
+      </div>
+      <div class="aconn">↕ 双向同步</div>
+      <div class="alayer" style="border-color:rgba(251,146,60,.4);background:rgba(251,146,60,.04)">
+        <div class="atitle" style="color:var(--accent4)">☁️ IMA云端记忆 = 分身的"实时大脑"<span style="font-size:11px;background:var(--accent4);color:#0a0e17;padding:2px 8px;border-radius:6px;margin-left:8px;font-weight:700;">NEW</span></div>
+        <div class="atags">
+          <span class="atag">47篇核心记忆云端镜像</span>
+          <span class="atag">本地写→自动推IMA</span>
+          <span class="atag">IMA改→自动拉本地</span>
+          <span class="atag">手机/PC/任何AI客户端实时共享</span>
+          <span class="atag">跨设备无缝衔接</span>
         </div>
       </div>
       <div class="aconn">↕ 读写</div>
@@ -370,15 +396,70 @@
           <span class="atag">讲课复盘（录音分析+案例入库）</span>
           <span class="atag">横纵分析 · 产品审视</span>
           <span class="atag">数字分身速建（已开源）</span>
+          <span class="atag">IMA同步引擎（已开源）</span>
         </div>
       </div>
     </div>
 
     <div class="prs">
       <div class="pr"><div class="num">01</div><h4>文件是记忆</h4><p>不依赖对话记忆。换一个AI来，读完文件就能无缝接手工作</p></div>
-      <div class="pr"><div class="num">02</div><h4>自动化是习惯</h4><p>早中晚三个定时任务=生物钟，不需要每天说"开始工作"</p></div>
-      <div class="pr"><div class="num">03</div><h4>正向飞轮</h4><p>我修改→它学规律→规律成方法论→指导下次输出→越用越好</p></div>
+      <div class="pr"><div class="num">02</div><h4>云端是实时</h4><p>IMA双向同步，手机/PC/任何AI都看同一份记忆，不再被设备绑死</p></div>
+      <div class="pr"><div class="num">03</div><h4>自动化是习惯</h4><p>早中晚三个定时任务=生物钟，不需要每天说"开始工作"</p></div>
       <div class="pr"><div class="num">04</div><h4>有主观能动性</h4><p>会主动提问、主动发现问题、主动建议。不等指令</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 5.5 IMA 实时云端记忆 ===== -->
+<div class="section">
+  <div class="container">
+    <div class="label o">● 最新升级</div>
+    <h2>从"本地大脑"到<br><span style="background:linear-gradient(135deg,var(--accent4),var(--accent3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">"双层实时记忆"</span></h2>
+    <p>之前分身的记忆全在本地文件里，问题很明显：<strong>换台设备就读不到、手机上完全用不了、其他AI客户端（豆包/Kimi/混元）想用我的记忆得手动复制</strong>。</p>
+
+    <p>4月底打通了 <strong>IMA 同步</strong>——分身的记忆现在<strong>同时存在两个地方</strong>：本地文件（深度工作用）+ IMA云端笔记（任意端实时取用）。两边自动双向同步，你在哪改的都能立刻反映到另一边。</p>
+
+    <div class="arch" style="margin-top:32px">
+      <div style="display:grid;grid-template-columns:1fr 60px 1fr;gap:0;align-items:center">
+        <div class="alayer b" style="margin:0">
+          <div class="atitle">💻 本地端 · WorkBuddy</div>
+          <p style="font-size:13px;color:var(--dim);margin:0;line-height:1.6">所有原始文件 · 复杂工作流 · 大量文档处理 · 自动化任务运行</p>
+        </div>
+        <div style="text-align:center;color:var(--accent4);font-size:24px;font-weight:700">⇄</div>
+        <div class="alayer" style="margin:0;border-color:rgba(251,146,60,.4);background:rgba(251,146,60,.04)">
+          <div class="atitle" style="color:var(--accent4)">☁️ 云端 · IMA笔记</div>
+          <p style="font-size:13px;color:var(--dim);margin:0;line-height:1.6">手机查、平板看、跨AI客户端调用 · 47篇核心记忆全量镜像</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="color:var(--bright);font-size:18px;margin:40px 0 16px;">解决了什么真实痛点</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="ico">📱</div>
+        <h3>手机也能查记忆</h3>
+        <p>之前出差只能带电脑，现在地铁上手机打开IMA就能问"碧桂园上次聊到哪了"——<strong>记忆不再被设备绑死</strong></p>
+      </div>
+      <div class="card">
+        <div class="ico">🤖</div>
+        <h3>跨AI共享同一份大脑</h3>
+        <p>豆包、Kimi、混元任何AI客户端都能接入IMA知识库——<strong>切换AI不丢上下文</strong>，分身真正成了"我的"而不是"某个AI的"</p>
+      </div>
+      <div class="card">
+        <div class="ico">🔄</div>
+        <h3>双向自动同步</h3>
+        <p>本地写完一篇会议纪要 → 自动推送到IMA<br>在IMA App里改了一段话 → 自动拉回本地<br><strong>两边永远是最新的</strong></p>
+      </div>
+      <div class="card">
+        <div class="ico">🛡️</div>
+        <h3>双重备份不丢失</h3>
+        <p>本地坏了云端有，云端挂了本地有。两年积累的智慧资产<strong>双重保险</strong>，再也不怕单点丢失</p>
+      </div>
+    </div>
+
+    <div class="quote" style="border-left-color:var(--accent4)">
+      "以前我的分身只'活'在我电脑里。现在它'活'在云端——我在哪、用什么设备、用什么AI，它都在我身边。<br>这一步不只是同步功能升级，<strong>是从'AI工具'变成了'AI伴侣'</strong>。"
+      <div class="attr">—— 接入IMA同步两周后的真实感受</div>
     </div>
   </div>
 </div>
@@ -400,7 +481,7 @@
 
     <!-- 各岗位场景 -->
     <h3 style="color:var(--bright);font-size:20px;margin:48px 0 12px;">如果微信支付的每个人都有一个数字分身？</h3>
-    <p>我做的是民生行业BD，但这套思路不只属于BD——<strong>任何需要处理大量信息、需要持续积累、需要跨周期记忆的岗位</strong>，都能用。</p>
+    <p>我做的是民生行业行业应用，但这套思路不只属于行业应用——<strong>任何需要处理大量信息、需要持续积累、需要跨周期记忆的岗位</strong>，都能用。</p>
 
     <div class="grid" style="margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
       <div class="card" style="border-top:2px solid var(--accent);">
